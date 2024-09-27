@@ -20,6 +20,11 @@
 
 9. Tell me about yourself, work experience.
 
+10. What is your proudest achievement?
+
+11. How have you successfully worked on a team in the past?
+
+12. How does your educational and professional background makes you a better fit for this position?
 
 # Technical Questions:
 
