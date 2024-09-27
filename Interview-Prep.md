@@ -78,6 +78,26 @@ Write a binary tree implementation
 
 LeetCode style problem looking for intersecting points on two squares.
 
+reverse a string in any language
+
+
+Why do you want to work at State Farm? 
+
+Describe your background and qualifications for this position.
+
+Tell me about the project that you're most proud of.
+
+What are your salary requirements
+
+I was asked specific questions about experiences listed on my resume Technical Questions
+
+Coding challenge: Leetcode Easy/Medium question that required knowledge of string manipulation, lists, loops
+
+Explain your thought process while solving the coding challenge
+
+Rate your experience with cloud technologies and coding
+
+
 
 
 
