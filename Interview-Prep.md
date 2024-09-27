@@ -103,6 +103,7 @@ Implement a queue
 
 python coding(avacado price listing)
 
+Coding question was about figuring out if two rectangles intersect
 
 
 
