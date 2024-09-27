@@ -97,6 +97,11 @@ Explain your thought process while solving the coding challenge
 
 Rate your experience with cloud technologies and coding
 
+Leetcode medium algorithm problem.
+
+Implement a queue
+
+python coding(avacado price listing)
 
 
 
